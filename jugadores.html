@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salón de la Fama | Tier List</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    </head>
+<body class="bg-white text-dark">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black p-3 shadow-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning" href="#">
+                <i class="bi bi-trophy-fill me-2"></i>LEGENDS
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuBootstrap">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuBootstrap">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">INICIO</a></li>
+                    <li class="nav-item"><a class="nav-link" href="competiciones.html">COMPETICIONES</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-warning" href="#" role="button" data-bs-toggle="dropdown">
+                            INFORMACION 
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="index.html#formulario">CONTACTO</a></li>                            
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#estadisticas">ESTADISTICAS GOLES</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="headerCarrusel" class="carousel slide carousel-fade mt-5" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#headerCarrusel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#headerCarrusel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#headerCarrusel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="2500">
+                <div style="height: 70vh; background: url(img/carrusel1.jpg) center/cover;"></div>
+                <div class="carousel-caption d-none d-md-block">
+                    <h2 class="display-4 fw-bold">Los Dioses del Olimpo</h2>
+                    <p class="lead">Solo los elegidos entran en la historia.</p>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="2500">
+                <div style="height: 70vh; background: url(img/carrusel2.jpg) center/cover;"></div>
+                <div class="carousel-caption d-none d-md-block">
+                    <h2 class="display-4 fw-bold">Talento Puro</h2>
+                    <p class="lead">La magia sucede cuando tocan el balón.</p>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="2500">
+                <div style="height: 70vh; background: url(img/carrusel3.jpg) center/cover;"></div>
+                <div class="carousel-caption d-none d-md-block">
+                    <h2 class="display-4 fw-bold">Récords Imbatibles</h2>
+                    <p class="lead">Números que definen carreras.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#headerCarrusel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#headerCarrusel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </header>
+
+    <div class="container my-5">
+        <div class="row">
+            
+            <main class="col-lg-9">
+                
+                <div class="text-center mb-5">
+                    <h1 class="fw-bold text-uppercase">Tier List Histórica</h1>
+                    <p class="text-muted">Clasificación basada en títulos, talento e impacto.</p>
+                </div>
+
+                <ul class="nav nav-pills nav-fill mb-4" id="pills-tab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="btn btn-outline-dark w-100 active fw-bold rounded-pill" id="pills-s-tab" data-bs-toggle="pill" data-bs-target="#pills-s" type="button">
+                            TIER S (GOAT)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="btn btn-outline-dark w-100  fw-bold rounded-pill" id="pills-a-tab" data-bs-toggle="pill" data-bs-target="#pills-a" type="button">
+                            TIER A (LEYENDAS)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="btn btn-outline-dark w-100  fw-bold rounded-pill" id="pills-b-tab" data-bs-toggle="pill" data-bs-target="#pills-b" type="button">
+                            TIER B (CLASE MUNDIAL)
+                        </button>
+                    </li>
+                </ul>
+
+                <div class="tab-content" id="pills-tabContent">
+                    
+                    <div class="tab-pane fade show active" id="pills-s" role="tabpanel">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="card bg-dark border-warning h-100 text-white">
+                                    <div class="card-header bg-warning text-dark fw-bold d-flex justify-content-between">
+                                        <span>LIONEL MESSI</span>
+                                        <span><i class="bi bi-star-fill"></i> 99</span>
+                                    </div>
+                                    <img src="img/messi.jpg" class="card-img-top" alt="Messi" style="height: 300px; object-fit: cover; object-position: top;">
+                                    <div class="card-body">
+                                        <p class="card-text text-white">El genio absoluto. Máximo ganador del Balón de Oro y Campeón del Mundo 2022.</p>
+                                        <div class="badge bg-warning text-dark">Dribbling 99</div>
+                                        <div class="badge bg-warning text-dark">Pase 99</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card bg-dark  border-warning h-100 text-white">
+                                    <div class="card-header bg-warning text-dark fw-bold d-flex justify-content-between">
+                                        <span>CRISTIANO RONALDO</span>
+                                        <span><i class="bi bi-star-fill"></i> 99</span>
+                                    </div>
+                                    <img src="img/cristiano.jpg" class="card-img-top" alt="CR7" style="height: 300px; object-fit: cover; object-position: top;">
+                                    <div class="card-body">
+                                        <p class="card-text text-white">La máquina de goles. Máximo goleador histórico y 5 veces ganador de Champions.</p>
+                                        <div class="badge bg-warning text-dark">Tiro 99</div>
+                                        <div class="badge bg-warning text-dark">Físico 99</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pills-a" role="tabpanel">
+                        <div class="row g-4">
+                            <div class="col-md-4 col-sm-6">
+                                <div class="card bg-dark border-secondary h-100 text-light">
+                                    <img src="img/maradona.jpg" class="card-img-top grayscale" alt="Maradona" style="height: 300px; object-fit: cover; object-position: top;">
+                                    <div  class="card-body">
+                                        <h2 class="card-title h5">Maradona</h2>
+                                        <p class="small text-light">El "D10S" del fútbol argentino.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-sm-6">
+                                <div class="card bg-dark border-secondary h-100 text-light">
+                                    <img src="img/pele.jpg" class="card-img-top" alt="Pele" style="height: 300px; object-fit: cover; object-position: top;">
+                                    <div class="card-body">
+                                        <h2 class="card-title h5">Pelé</h2>
+                                        <p class="small text-light">El único con 3 mundiales.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-sm-6">
+                                <div class="card bg-dark border-secondary h-100 text-light">
+                                    <img src="img/cruyff.jpg" class="card-img-top" alt="Cruyff" style="height: 300px; object-fit: cover;">
+                                    <div class="card-body">
+                                        <h2 class="card-title h5">Cruyff</h2>
+                                        <p class="small text-light">Elegancia pura en el campo.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pills-b" role="tabpanel">
+                         <div class="alert alert-info bg-dark text-info border-info">
+                            <i class="bi bi-info-circle me-2"></i> Esta sección se está actualizando con más estrellas como Ronaldinho, Zidane, Neymar, Xavi e Iniesta.
+                         </div>
+                    </div>
+                </div>
+
+                <div class="accordion mt-5" id="accordionFaq">
+                    <div class="accordion-item bg-dark text-white border-secondary">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed bg-dark text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                ¿Cómo se define el TIER S?
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body text-light">
+                                El Tier S está reservado para jugadores que han cambiado la historia del deporte, dominando una era completa y rompiendo récords imposibles.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item bg-dark text-white border-secondary">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed bg-dark text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                Criterios de Selección
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body text-light">
+                                Se toman en cuenta: Títulos Mundiales, Champions League, Balones de Oro y longevidad en la élite.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </main>
+
+            <aside  class="col-lg-3 mt-4 mt-lg-0">
+                <div class="card bg-dark border-secondary mb-3">
+                    <div class="card-header fw-bold border-secondary text-white">
+                        <i id="estadisticas" class="bi bi-list-stars me-2"></i> Top 5 Goleadores
+                    </div>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item bg-dark text-light border-secondary d-flex justify-content-between align-items-center">
+                            1. C. Ronaldo
+                            <span class="badge bg-warning rounded-pill">959+</span>
+                        </li>
+                        <li class="list-group-item bg-dark text-light border-secondary d-flex justify-content-between align-items-center">
+                            2. L. Messi
+                            <span class="badge bg-warning rounded-pill">896+</span>
+                        </li>
+                        <li class="list-group-item bg-dark text-light border-secondary d-flex justify-content-between align-items-center">
+                            3. Josef Bican
+                            <span class="badge bg-warning rounded-pill">805</span>
+                        </li>
+                        <li class="list-group-item bg-dark text-light border-secondary d-flex justify-content-between align-items-center">
+                            4. Pelé
+                            <span class="badge bg-warning rounded-pill">770</span>
+                        </li>
+                        <li class="list-group-item bg-dark text-light border-secondary d-flex justify-content-between align-items-center">
+                            5. Romario
+                            <span class="badge bg-warning rounded-pill">761</span>
+                        </li>                        
+                    </ul>
+                </div>
+
+                <div class="card bg-warning text-dark mb-3">
+                    <div class="card-body text-center">
+                        <h3 class="card-title fw-bold">¡Vota ahora!</h3>
+                        <p class="card-text small">¿Quién es el GOAT para ti?</p>
+                        <a href="index.html#formulario" class="btn btn-dark btn-sm w-100">Ir a Encuesta</a>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+    </div>
+
+    <footer class="bg-black text-center text-white-50 py-4 border-top border-secondary">
+        <div class="container">
+            <p class="text-uppercase fw-bold text-warning mb-0">LEGENDS TIER LSIT </p>
+            <small>Proyecto Trimestral Breinner &copy; 2026 </small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
